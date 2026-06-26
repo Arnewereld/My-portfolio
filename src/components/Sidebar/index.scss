@@ -90,6 +90,12 @@
       }
     }
 
+    a.mobile-link {
+      &:after {
+        content: 'APP';
+      }
+    }
+
     a.portfolio-link {
       &:after {
         content: 'PORTFOLIO';
